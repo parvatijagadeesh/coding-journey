@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/parvatijagadeesh/coding-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/parvatijagadeesh/coding-journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Greedy
 |  |
@@ -25,4 +26,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/parvatijagadeesh/coding-journey/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Hash Table
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/parvatijagadeesh/coding-journey/tree/master/1357-apply-discount-every-n-orders) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/parvatijagadeesh/coding-journey/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
