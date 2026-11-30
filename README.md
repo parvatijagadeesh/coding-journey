@@ -29,9 +29,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/parvatijagadeesh/coding-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1357-apply-discount-every-n-orders](https://github.com/parvatijagadeesh/coding-journey/tree/master/1357-apply-discount-every-n-orders) |
 ## Design
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/parvatijagadeesh/coding-journey/tree/master/1357-apply-discount-every-n-orders) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/parvatijagadeesh/coding-journey/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/parvatijagadeesh/coding-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
