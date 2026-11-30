@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/parvatijagadeesh/coding-journey/tree/master/0014-longest-common-prefix) |
+| [0027-remove-element](https://github.com/parvatijagadeesh/coding-journey/tree/master/0027-remove-element) |
 | [1357-apply-discount-every-n-orders](https://github.com/parvatijagadeesh/coding-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/parvatijagadeesh/coding-journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Greedy
@@ -64,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/parvatijagadeesh/coding-journey/tree/master/0020-valid-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/parvatijagadeesh/coding-journey/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
