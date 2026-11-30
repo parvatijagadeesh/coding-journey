@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/parvatijagadeesh/coding-journey/tree/master/0014-longest-common-prefix) |
 | [1357-apply-discount-every-n-orders](https://github.com/parvatijagadeesh/coding-journey/tree/master/1357-apply-discount-every-n-orders) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/parvatijagadeesh/coding-journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Greedy
@@ -43,8 +44,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/parvatijagadeesh/coding-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/parvatijagadeesh/coding-journey/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/parvatijagadeesh/coding-journey/tree/master/0014-longest-common-prefix) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/parvatijagadeesh/coding-journey/tree/master/0003-longest-substring-without-repeating-characters) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/parvatijagadeesh/coding-journey/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
